@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+int main() {
+int N;
+int price;
+int totalRevenue = 0;
+int lowPriceCount = 0;
+cout << "Enter number of fruits sold: ";
+cin >> N;
+for (int i = 1; i <= N; i++) {
+cout << "Enter price of fruit " << i << ": ";
+cin >> price;
+totalRevenue += price;
+if (price < 50) {
+cout << "Low Price Fruit";
+lowPriceCount++;
+}
+}
+
+cout << "Total Revenue: " << totalRevenue;
+cout << "Number of Low Price Fruits: " << lowPriceCount;
+ return 0;
+}
